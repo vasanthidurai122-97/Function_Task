@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Functions</title>
+
+    </head>
+    <body>
+        <h3>Functin Declaration</h3>
+
+          <p id ="s1"></p>
+         <script>
+             // add a two number is declaration
+
+                function addition(x , y){
+                    return x + y;
+                }
+                let Total = addition(6,10);
+                console.log(Total);
+            // multiply two numbers in expression
+               
+                const multiplys = function multiply(a, b){
+                    return a * b;
+                }
+                let Result = multiplys(11,11);
+                console.log(Result)
+
+            //arrow function
+               const sub = (u,v) => u / v;
+               console.log(sub(60,5));
+
+            // funtion with parameter
+                function myFunction(name,marks){
+                     let Report = name + " " +marks;
+                     return Report;
+                }
+                let fullName = myFunction("Visalatchi","87");
+                document.getElementById("s1").innerHTML = fullName;
+           // global & local scope
+
+              let gmsg = "Access Everwhere!";
+                function show(){
+                    let lmsg = "Not Access Everwhere";
+                    console.log(gmsg);
+                    console.log(lmsg);
+                }
+                show();
+                console.log(gmsg);
+                
+                // console.log(lmsg);  // NOT ACCESS ERROR OCCURED
+          
+         </script>
+    </body>
+</html>
